@@ -1,3 +1,14 @@
+> **CultureReset fork of [theupdateframework/python-tuf](https://github.com/theupdateframework/python-tuf).** Python reference implementation of The Update Framework (TUF).
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/theupdateframework/python-tuf).
+>
+> The upstream README follows unchanged.
+
+---
+
 # <img src="https://raw.githubusercontent.com/theupdateframework/artwork/3a649fa6/tuf-logo.svg" height="100" valign="middle" alt="TUF"/> A Framework for Securing Software Update Systems
 
 [![CI badge](https://github.com/theupdateframework/python-tuf/actions/workflows/ci.yml/badge.svg)](https://github.com/theupdateframework/python-tuf/actions/workflows/ci.yml)
