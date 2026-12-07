@@ -1,11 +1,19 @@
-> **CultureReset fork of [theupdateframework/python-tuf](https://github.com/theupdateframework/python-tuf).** Python reference implementation of The Update Framework (TUF).
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/theupdateframework/python-tuf).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[theupdateframework/python-tuf](https://github.com/theupdateframework/python-tuf)** (default branch `develop`). Upstream describes itself as: Python reference implementation of The Update Framework (TUF).
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `cc8a376` (2026-09-15). Upstream `develop` now has 66 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/theupdateframework/python-tuf).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `efd8e00` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
